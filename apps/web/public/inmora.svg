@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="Inmora">
+  <defs>
+    <linearGradient id="inmora-glow" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="inmora-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="48" fill="#09090b"/>
+  <ellipse cx="100" cy="52" rx="72" ry="40" fill="url(#inmora-glow)"/>
+  <g transform="translate(44 56)">
+    <path fill="url(#inmora-bar)" d="M0 88V36h24v52H0zm32-20V0h24v88H32V68zm32 28V20h24v76H64z"/>
+    <path fill="#ecfdf5" fill-opacity="0.12" d="M8 44h8v8H8v-8zm8 16h8v8h-8v-8zm40-36h8v8h-8v-8zm0 16h8v8h-8v-8zm0 16h8v8h-8v-8zm32-52h8v8h-8V8zm0 16h8v8h-8v-8zm0 16h8v8h-8v-8z"/>
+  </g>
+</svg>

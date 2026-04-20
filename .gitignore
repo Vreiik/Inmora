@@ -1,0 +1,15 @@
+node_modules
+.next
+dist
+.turbo
+.expo
+
+# Secretos / entorno local (no subir claves)
+apps/web/.env.local
+apps/mobile/.env
+@Claves/
+**/client_secret*.json
+
+# Supabase CLI (no subir estado local)
+supabase/.temp/
+supabase/.branches/
